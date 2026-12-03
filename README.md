@@ -1,16 +1,57 @@
-## Hi there 👋
+# 🚀 SolHorizon `v1.0.0` — Solana DEX Token Scanner & AI Rotational Bot
 
-<!--
-**SolHorizon/SolHorizon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**SolHorizon** is a free, non-custodial Windows desktop trading terminal for Solana DEX tokens. It combines real-time multi-DEX pool discovery, automated RugCheck safety filtering, Google Gemini AI momentum scoring, and sub-second WebSocket position tracking—running **100% locally on your own PC**.
 
-Here are some ideas to get you started:
+> 🧪 **v1.0.0 Public Beta — Early Testers Wanted!**  
+> SolHorizon `v1.0.0` has just launched! Download the Windows installer from **[Releases](https://github.com)**, test your strategies risk-free in **Paper Mode**, and send bug reports, win-rate CSVs, or feature requests to **solhorizonapp@proton.me** or via **[GitHub Issues](https://github.com)**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## ✨ Key Features
+
+- **🔍 5-DEX Automated Pool Discovery:** Scans DEX Screener live feeds plus on-chain transactions across **PumpSwap, Raydium, Raydium-CPMM, Meteora-DLMM, and Meteora-Pool** every 60 seconds.
+- **🛡️ Pre-Buy RugCheck & Momentum Shield:** Automatically blocks tokens with active Mint/Freeze authorities, LP Lock `< 90%`, Top 10 holders `> 85%`, inflated FDV/Liquidity ratios (`> 18x`), low 5m buys, or heavy sell pressure before any AI call or swap occurs.
+- **🤖 Google Gemini AI Scoring (`8–10/10` Filter):** Batches clean `SAFE` candidates to Gemini AI and only triggers entries when a token meets your strict momentum and quality threshold (`8/10` to `10/10`).
+- **⚡ Sub-Second WebSocket & 2s Price Engine:** Subscribes directly to pool SOL/Token vaults via Helius/Alchemy WebSockets (with 2-second DEX Screener HTTP backup) to execute exits in real time.
+- **🎯 Automated Rotational Risk Management:**
+  - **Trailing Take-Profit:** Arms at your TP% (default `+25%`) and trails peak profit (default `-8%` pullback) to ride breakouts.
+  - **Breakeven Lock:** Arms at `+16%` and locks a `+5%` protective floor so winning trades don't turn red.
+  - **Stop-Loss & Stagnant Eviction:** Caps downside at `-15%` and rotates out sideways positions after `10` minutes to keep capital moving.
+  - **Automatic SPL / Token-2022 Rent Reclaim:** Closes empty token accounts on every Live sell (plus a 1-click **Reclaim Rent** sweep) to recover `~0.00204 SOL` per trade.
+- **📊 Excel-Ready CSV Trade Analytics:** Export Current Session or All-Time trade logs with separate **Paper** and **Live SOL** win-rate and net PnL summaries.
+
+---
+
+## 🔒 Security, Privacy & Transparency (No Server, No Key Collection)
+
+Because SolHorizon is distributed as a compiled Windows binary to protect its proprietary execution engine, transparency and local security come first:
+
+1. **Zero External Servers:** SolHorizon connects **only** directly from your PC to public APIs you configure (**Alchemy/Helius RPC, Google Gemini, RugCheck, DEX Screener, and Jupiter**).
+2. **Windows DPAPI Local Encryption:** Your API keys, burner wallet private key, and strategy settings are encrypted locally on your machine (`%LocalAppData%\SolHorizon\`) tied strictly to your Windows user login.
+3. **Burner Wallet Isolation:** Always use a dedicated, low-balance burner wallet funded only with the SOL you intend to trade.
+4. **Honest, Transparent Fee Model:** SolHorizon is **100% free to download** with **no monthly subscriptions**. Live SOL sell swaps routed via Jupiter include a transparent **1.00% platform sell fee (`0.00%` on buys)** to fund ongoing development.
+
+---
+
+## 📥 Download & Quick Start (Windows 10 / 11 64-Bit)
+
+1. Go to the **[Releases Page](https://github.com)** and download **`SolHorizon-Setup-v1.0.0.exe`**.
+   - *Note on Windows SmartScreen:* Because `v1.0.0` is a brand-new indie release without a costly EV code-signing certificate yet, Windows Defender SmartScreen may display *"Windows protected your PC"*. Click **More info → Run anyway** (you can also verify the installer's **SHA-256 checksum** listed on the Release page or scan it on VirusTotal).
+2. Run **`SolHorizon-Setup-v1.0.0.exe`** (all `.NET 10` dependencies are bundled—no extra runtimes needed).
+3. Launch **SolHorizon** from your Desktop shortcut and open **🔑 API & Wallet Settings**:
+   - Paste your free **Alchemy Solana Mainnet RPC URL** and **Google Gemini API Key** *(leave Burner Private Key blank if testing Paper Mode only)*.
+4. Open **⚙ Trading & Strategy**, confirm **🧪 Paper Mode** is selected, and click **▶ Start Bot (60s)** to watch live discovery and simulated trades risk-free!
+
+---
+
+## 📬 Tester Feedback & Support
+
+- **Official Email:** `solhorizonapp@proton.me`
+- **Bug Reports & Feature Ideas:** Open an issue in the **[Issues tab](https://github.com)** with your Windows version and exported CSV summary.
+
+---
+
+## ⚠️ Disclaimer
+
+*Cryptocurrency and decentralized token trading carry substantial risk of financial loss. SolHorizon is an automated analytical and execution tool provided "as is" without warranties of any kind and does not constitute financial or investment advice. Always test thoroughly in Paper Mode first and never trade funds you cannot afford to lose.*
+
