@@ -3,7 +3,7 @@
 **SolHorizon** is a free, non-custodial Windows desktop trading terminal for Solana DEX tokens. It combines real-time multi-DEX pool discovery, automated RugCheck safety filtering, Google Gemini AI momentum scoring, and sub-second WebSocket position tracking—running **100% locally on your own PC**.
 
 > 🧪 **v1.0.0 Public Beta — Early Testers Wanted!**  
-> SolHorizon `v1.0.0` is now live! Download the Windows installer from **[Releases](https://github.com)**, test your strategies risk-free in **Paper Mode**, and send bug reports, exported CSVs, or feature requests to **solhorizonapp@proton.me** or via **[GitHub Issues](https://github.com)**.
+> SolHorizon `v1.0.0` is now live! Download the Windows installer from **[Releases](https://github.com/SolHorizon/SolHorizon/releases/tag/v1.0.0)**, test your strategies risk-free in **Paper Mode**, and send bug reports, exported CSVs, or feature requests to **solhorizonapp@proton.me** or via **[GitHub Issues](https://github.com/SolHorizon/SolHorizon/issues)**.
 
 ---
 
@@ -36,7 +36,7 @@ Because SolHorizon is distributed as a compiled Windows binary to protect its pr
 
 ## 📥 Download & Quick Start (Windows 10 / 11 64-Bit)
 
-1. Go to the **[Releases Page](https://github.com)** and download **`SolHorizon-Setup-v1.0.0.msi`**.
+1. Go to the **[Releases Page](https://github.com/SolHorizon/SolHorizon/releases/tag/v1.0.0)** and download **`SolHorizon-Setup-v1.0.0.msi`**.
    - *Note on Windows SmartScreen:* Because `v1.0.0` is an indie release without a costly EV code-signing certificate yet, Windows Defender SmartScreen may display *"Windows protected your PC"*. Click **More info → Run anyway** (you can verify the installer's **SHA-256 checksum** on the Release page or check the **[VirusTotal Report](https://www.virustotal.com/gui/file/ca79ad395d25259108b798873744330291ff71c9ad76b4ca5be1784cbe81b165)** first).
 2. Run **`SolHorizon-Setup-v1.0.0.msi`** (all `.NET 10` dependencies are bundled—no extra runtimes needed).
 3. Launch **SolHorizon** from your Desktop shortcut and open **🔑 API & Wallet Settings**:
@@ -48,7 +48,7 @@ Because SolHorizon is distributed as a compiled Windows binary to protect its pr
 ## 📬 Tester Feedback & Support
 
 - **Official Email:** `solhorizonapp@proton.me`
-- **Bug Reports & Feature Ideas:** Open an issue in the **[Issues Tab](https://github.com)** with your Windows version and exported CSV summary.
+- **Bug Reports & Feature Ideas:** Open an issue in the **[Issues Tab](https://github.com/SolHorizon/SolHorizon/issues)** with your Windows version and exported CSV summary.
 
 ---
 
