@@ -1,9 +1,16 @@
 # 🚀 SolHorizon `v1.0.0` — Solana DEX Token Scanner & AI Rotational Bot
 
+![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6?style=flat-square&logo=windows)
+![Framework](https://img.shields.io/badge/.NET-10.0%20Self--Contained-512BD4?style=flat-square&logo=dotnet)
+![Release](https://img.shields.io/badge/Release-v1.0.0%20Public%20Beta-69F0AE?style=flat-square)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-Verified%20Scan-394EFF?style=flat-square&logo=virustotal)](https://www.virustotal.com/gui/file/ca79ad395d25259108b798873744330291ff71c9ad76b4ca5be1784cbe81b165)
+
 **SolHorizon** is a free, non-custodial Windows desktop trading terminal for Solana DEX tokens. It combines real-time multi-DEX pool discovery, automated RugCheck safety filtering, Google Gemini AI momentum scoring, and sub-second WebSocket position tracking—running **100% locally on your own PC**.
 
 > 🧪 **v1.0.0 Public Beta — Early Testers Wanted!**  
 > SolHorizon `v1.0.0` is now live! Download the Windows installer from **[Releases](https://github.com/SolHorizon/SolHorizon/releases/tag/v1.0.0)**, test your strategies risk-free in **Paper Mode**, and send bug reports, exported CSVs, or feature requests to **solhorizonapp@proton.me** or via **[GitHub Issues](https://github.com/SolHorizon/SolHorizon/issues)**.
+
+![SolHorizon v1.0.0 Paper Mode Dashboard](solhorizon.jpg)
 
 ---
 
