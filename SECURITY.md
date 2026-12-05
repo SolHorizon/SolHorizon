@@ -4,7 +4,8 @@
 
 | Version | Supported |
 | ------- | --------- |
-| 1.0.x   | ✅ Yes     |
+| 1.0.1   | ✅ Yes (Latest) |
+| 1.0.0   | ❌ Deprecated (Superseded by v1.0.1) |
 
 ## Local Encryption & Architecture
 - **Zero External Servers:** SolHorizon connects strictly from the user's PC to user-configured endpoints (Alchemy/Helius RPC, Google Gemini, RugCheck, DEX Screener, Jupiter).
@@ -12,7 +13,7 @@
 
 ## Binary Verification
 Always verify the official installer SHA-256 checksum before running:
-- **`SolHorizon-Setup-v1.0.0.msi`:** `ca79ad395d25259108b798873744330291ff71c9ad76b4ca5be1784cbe81b165`
+- **`SolHorizon-Setup-v1.0.1.msi`:** `d00c0d233bbb6deaa281be38a9eb1592d195be50c06b670d0442a30c14304064`
 
 ## Reporting a Vulnerability
 Please report any security concerns or bugs privately to **solhorizonapp@proton.me**.
