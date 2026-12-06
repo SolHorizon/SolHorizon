@@ -14,6 +14,12 @@
 
 ---
 
+## 🎬 Full Walkthrough Demo (Install → Paper Mode → Live SOL Proof)
+
+https://github.com/user-attachments/assets/33a4eeb7-f047-455a-8df9-55d631bcf69b
+
+---
+
 ## ✨ Key Features
 
 - **🔍 5-DEX Automated Pool Discovery:** Scans DEX Screener live feeds plus on-chain transactions across **PumpSwap, Raydium, Raydium-CPMM, Meteora-DLMM, and Meteora-Pool** every 60 seconds.
