@@ -49,9 +49,9 @@ Because SolHorizon is distributed as a compiled Windows binary to protect its pr
 
 ## 📥 Download & Quick Start (Windows 10 / 11 64-Bit)
 
-1. Go to the **[Releases Page](https://github.com/SolHorizon/SolHorizon/releases/tag/v1.0.1)** and download **`SolHorizon-Setup-v1.0.1.msi`**.
+1. Go to the **[Releases Page](https://github.com/SolHorizon/SolHorizon/releases/tag/v1.0.1)** and download **`SolHorizon-Setup.msi`**.
    - *Note on Windows SmartScreen:* Because `v1.0.1` is an indie release without a costly EV code-signing certificate yet, Windows Defender SmartScreen may display *"Windows protected your PC"*. Click **More info → Run anyway** (you can verify the installer's **SHA-256 checksum** on the Release page or check the **[VirusTotal Report](https://www.virustotal.com/gui/file/d00c0d233bbb6deaa281be38a9eb1592d195be50c06b670d0442a30c14304064)** first).
-2. Run **`SolHorizon-Setup-v1.0.1.msi`** (all `.NET 10` dependencies are bundled—no extra runtimes needed).
+2. Run **`SolHorizon-Setup.msi`** (all `.NET 10` dependencies are bundled—no extra runtimes needed).
 3. Launch **SolHorizon** from your Desktop shortcut and open **🔑 API & Wallet Settings**:
    - Paste your free **Alchemy Solana Mainnet RPC URL** and **Google Gemini API Key** *(required)*. Leave **Burner Private Key** and **Helius WebSocket URL** blank if testing Paper Mode only.
 4. Open **⚙ Trading & Strategy**, confirm **🧪 Paper Mode** is selected, and click **▶ Start Bot (60s)** to watch live discovery and simulated trades risk-free!
