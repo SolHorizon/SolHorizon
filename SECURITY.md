@@ -13,7 +13,7 @@
 
 ## Binary Verification
 Always verify the official installer SHA-256 checksum before running:
-- **`SolHorizon-Setup-v1.0.1.msi`:** `d00c0d233bbb6deaa281be38a9eb1592d195be50c06b670d0442a30c14304064`
+- **`SolHorizon-Setup.msi`:** `d00c0d233bbb6deaa281be38a9eb1592d195be50c06b670d0442a30c14304064`
 
 ## Reporting a Vulnerability
 Please report any security concerns or bugs privately to **solhorizonapp@proton.me**.
