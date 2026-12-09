@@ -4,6 +4,7 @@
 [![Framework](https://img.shields.io/badge/.NET-10.0%20Self--Contained-512BD4?style=flat-square&logo=dotnet)](https://learn.microsoft.com/en-us/dotnet/core/whats-new/dotnet-10/overview)
 [![Release](https://img.shields.io/badge/Release-v1.0.1%20Public%20Beta-69F0AE?style=flat-square)](https://github.com/SolHorizon/SolHorizon/releases/latest)
 [![VirusTotal](https://img.shields.io/badge/VirusTotal-Verified%20Scan-394EFF?style=flat-square&logo=virustotal)](https://www.virustotal.com/gui/file/1cad22092fd6714643fd905eb6d02cc494e06d6cb4432ab98d833e936df824dd)
+[![Product Hunt](https://img.shields.io/badge/Product%20Hunt-Live%20Launch-FF6154?style=flat-square&logo=producthunt&logoColor=white)](https://producthunt.com/products/solhorizon?launch=solhorizon)
 
 **SolHorizon** is a free, non-custodial Windows desktop trading terminal for Solana DEX tokens. It combines real-time multi-DEX pool discovery, automated RugCheck safety filtering, Google Gemini AI momentum scoring, and sub-second WebSocket position tracking—running **100% locally on your own PC**.
 
