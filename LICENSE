@@ -1,0 +1,20 @@
+SOLHORIZON END-USER LICENSE AGREEMENT (EULA) & RISK DISCLOSURE
+
+Version 1.1.0 — Copyright (c) 2026 SolHorizon (solhorizonapp@proton.me)
+
+1. GRANT OF LICENSE
+SolHorizon grants you a personal, non-exclusive, non-transferable, revocable license to install and use the SolHorizon desktop software on Windows 10/11 (64-bit) computers. You may not decompile, reverse-engineer, disassemble, or redistribute modified copies of the software.
+
+2. NON-CUSTODIAL OPERATION & LOCAL SECURITY
+SolHorizon operates locally on your computer. Your API keys and burner wallet private keys are encrypted locally via Windows DPAPI and are never transmitted to SolHorizon servers. You are solely responsible for securing your computer, Windows account, and wallet recovery phrases.
+
+3. CRYPTOCURRENCY & TRADING RISK DISCLAIMER
+Trading decentralized cryptocurrency tokens on Solana carries extreme financial risk, including total loss of capital due to market volatility, smart-contract exploits, slippage, or liquidity rug pulls. SolHorizon is an automated analytical and execution tool and does NOT provide financial, investment, or legal advice. You use Paper Mode and Live SOL Mode entirely at your own risk.
+
+4. TRANSPARENT PLATFORM FEE
+Live SOL sell transactions routed through Jupiter include an automated 1.00% platform sell fee (0.00% on buys).
+
+5. DISCLAIMER OF WARRANTIES & LIMITATION OF LIABILITY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. IN NO EVENT SHALL SOLHORIZON OR ITS DEVELOPERS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, TRADING LOSSES, OR LOST FUNDS ARISING FROM THE USE OF THIS SOFTWARE.
+
+By downloading, installing, or using SolHorizon, you acknowledge that you have read, understood, and accepted all terms above.
