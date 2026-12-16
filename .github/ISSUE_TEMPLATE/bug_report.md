@@ -1,38 +1,21 @@
 ---
 name: Bug report
-about: Create a report to help us improve
-title: ''
-labels: ''
+about: Report a crash, RPC/WebSocket issue, or UI bug in SolHorizon
+title: "[Bug]: "
+labels: bug
 assignees: ''
 
 ---
 
 **Describe the bug**
-A clear and concise description of what the bug is.
+A clear description of what happened.
 
-**To Reproduce**
-Steps to reproduce the behavior:
-1. Go to '...'
-2. Click on '....'
-3. Scroll down to '....'
-4. See error
+**Environment**
+- SolHorizon Version: (e.g., v1.1.0)
+- Windows Version: (Windows 10 or Windows 11 x64)
+- Active Mode: (Paper Mode or Live SOL Mode)
 
-**Expected behavior**
-A clear and concise description of what you expected to happen.
+**Logs / Details**
+Paste any relevant lines from the **Live Bot Feed** or `Show Rejected` reason:
 
-**Screenshots**
-If applicable, add screenshots to help explain your problem.
-
-**Desktop (please complete the following information):**
- - OS: [e.g. iOS]
- - Browser [e.g. chrome, safari]
- - Version [e.g. 22]
-
-**Smartphone (please complete the following information):**
- - Device: [e.g. iPhone6]
- - OS: [e.g. iOS8.1]
- - Browser [e.g. stock browser, safari]
- - Version [e.g. 22]
-
-**Additional context**
-Add any other context about the problem here.
+*(Security reminder: Never paste API keys or burner wallet private keys!)*
