@@ -4,6 +4,22 @@ All notable changes to **SolHorizon** (Windows 10/11 x64) are documented in this
 
 ---
 
+## [v1.1.0](https://github.com/SolHorizon/SolHorizon/releases/tag/v1.1.0) — 2026-12-16
+
+### Added
+- **`Show Rejected (X)` Screener Toggle & `BLOCKED` Inspection Cards:** Added a live counter toggle in the Pre-Buy Screener header bar to inspect tokens filtered out by RugCheck, liquidity, age, or momentum rules—highlighted in dark crimson with exact `BLOCKED` rejection details on Line 2 and zero extra RPC, RugCheck, or Gemini AI calls.
+- **Session Stats & Earnings Panel:** Added a dedicated mode-aware (`Paper` vs. `Live SOL`) session card in the bottom-right sidebar tracking **Realized PnL**, **Closed Trades**, **Win Rate (`W/L`)**, **Best Trade** (with smart symbol trimming & full tooltip), and **Avg Hold Time**, automatically synced with `Reset Paper Balance`.
+- **Interactive Table Shortcuts & Live Refresh Preservation:**
+  - Row selection (`TokenMintAddress`), active column sort arrows, and viewport scroll position (`ScrollIntoView`) now stay preserved across 60-second live scans, Gemini AI batches, and column sort inversions.
+  - Added **Double-Click** on any row in Table 1 or Table 2 to open that token's live chart on DEX Screener, plus **`Esc` / empty-space click** to clear row selection.
+- **Live SOL Pre-Start Balance Guard:** Added a pre-session balance check when clicking **Start Bot** in Live SOL Mode that blocks starting with an itemized shortfall breakdown if the burner wallet has less than `LiveSolPerSlot + GasBufferSol` (preserving access to **Reclaim Rent** before spending AI/RPC quota).
+
+### Improved
+- **4-Tier Priority `Safety Status` & AI Score Ranking:** `Safety Status` now displays clean badges (`SAFE`, `FILTERED (1..2)`, `WARN (1..N)`, `NO PAIR`) sorted automatically with `SAFE` tokens at the top (ranked by Gemini AI Score `10/10` → `1/10` → `Pending`), followed by `FILTERED`, `WARN`, and `NO PAIR`.
+- **Refined Dark-Mode Palette & Responsive Toolbar Layout:** Updated selected rows to high-contrast slate-blue (`#233348`) with a cyan accent border (`#4FC3F7`), styled token ticker symbols in electric ice-cyan (`#7CE0FF`), updated negative PnL to fluorescent coral-red (`#FF5252`), and moved `Sell Selected`, `Reclaim Rent`, and `Export Trade CSV` into responsive header/navigation positions.
+
+---
+
 ## [v1.0.2](https://github.com/SolHorizon/SolHorizon/releases/tag/v1.0.2) — 2026-12-13
 
 ### Added
