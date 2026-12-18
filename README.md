@@ -13,8 +13,10 @@
 > SolHorizon `v1.1.1` is now live with our **interactive AI Robot Co-Pilot**, **leftward Holo-HUD**, **sci-fi audio suite**, and **seamless synthwave ocean viewport**! Download the Windows installer from **[Releases](https://github.com/SolHorizon/SolHorizon/releases/latest)**, test your strategies risk-free in **Paper Mode**, and send bug reports, exported CSVs, or feature requests to **solhorizonapp@proton.me** or via **[GitHub Issues](https://github.com/SolHorizon/SolHorizon/issues)**.
 
 
+<p align="center">
+  <img src="solhorizon.jpg" alt="SolHorizon v1.1.1 AI Robot Co-Pilot & Leftward Holo-HUD">
+</p>
 
-![SolHorizon v1.1.1 AI Robot Co-Pilot & Leftward Holo-HUD](solhorizon.jpg)
 
 ---
 
