@@ -4,6 +4,20 @@ All notable changes to **SolHorizon** (Windows 10/11 x64) are documented in this
 
 ---
 
+## [v1.1.1](https://github.com/SolHorizon/SolHorizon/releases/tag/v1.1.1) — 2026-12-18
+
+### Added
+- **Interactive AI Robot Co-Pilot (`MascotControl`):** Replaced the static right sidebar with an articulated robot mascot featuring periodic eye blinks, a live `PAPER` / `LIVE` chest monitor, zero-gravity thruster flight to the top when engines ignite, a visor scanner beam, and a double fist-pump + emerald `^ ^` eyes victory celebration on profitable exits.
+- **Leftward Modal Holo-HUD & Unified Holographic Modules:** Clicking the robot's chest monitor projects a leftward holographic beam and modal HUD (`🔑 API & Wallet Settings`, `⚙ Trading & Strategy`, `📖 Guide & Docs`, `📊 Export Trade CSV`, and `🚀 IGNITE ENGINES`) that expands smoothly into full `740×580` holographic views while dimming only the left workspace—supporting `Esc` and chest-click dismissal.
+- **Downward Live Bot Telemetry & Session Stats Holograms:** In Working Mode, the robot projects a downward holographic cone hosting the scrolling **Live Bot Telemetry** feed (with witty co-pilot status commentary) and the mode-aware **Session Stats** card (`Realized PnL`, `Closed Trades`, `Win Rate`, `Best Trade`, and `Avg Hold`).
+- **Seamless Synthwave Ocean Backdrop & First-Ignition Workspace Reveal:** Added a full-window, dual-buffer crossfading synthwave ocean loop (`background.mp4`) at 100% brightness on startup—keeping Table 1 and Table 2 hidden until your first engine ignition, when they appear over a translucent `65%` dark-glass backdrop.
+- **Custom Sci-Fi Audio Suite:** Added dedicated multi-channel sound effects for hologram open (`holo_open.mp3`), close (`holo_close.mp3`), hover (`holo_hover.mp3`), clicks (`holo_click.mp3`), engine ignition (`ignite.mp3`), standby (`standby.mp3`), and profitable exits (`profit.mp3`).
+
+### Improved
+- **Chest Stand-Down Safety Guard & Toolbar Styling:** Clicking the robot's chest monitor while positions are open prompts for confirmation (`Sell & Stand Down` vs. `Keep Working`) before standing down, and unified `STOP & SELL ALL` with the Table 2 dark-slate toolbar aesthetic.
+
+---
+
 ## [v1.1.0](https://github.com/SolHorizon/SolHorizon/releases/tag/v1.1.0) — 2026-12-16
 
 ### Added
