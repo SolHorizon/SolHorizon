@@ -16,6 +16,6 @@ A clear description of what happened.
 - Active Mode: (Paper Mode or Live SOL Mode)
 
 **Logs / Details**
-Paste any relevant lines from the **Live Bot Feed** or `Show Rejected` reason:
+Paste any relevant lines from the **Live Bot Telemetry** or `Show Rejected` reason:
 
 *(Security reminder: Never paste API keys or burner wallet private keys!)*
