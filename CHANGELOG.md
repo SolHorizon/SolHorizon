@@ -4,6 +4,24 @@ All notable changes to **SolHorizon** (Windows 10/11 x64) are documented in this
 
 ---
 
+## [v1.2.0](https://github.com/SolHorizon/SolHorizon/releases/tag/v1.2.0) — 2026-12-20
+
+### Added
+- **12-Second 0-CU Multi-Feed Discovery & 4-DEX Radar Rotation:** Replaced the 60-second on-chain RPC signature polling loop with a 12-second discovery cycle across DEX Screener live profiles, boosts, and rotating organic Solana pair searches (`SOLANA`, `PUMPSWAP`, `RAYDIUM`, and `METEORA`), slashing Alchemy Compute Unit usage by ~95% and adding a glowing, animated **`📡` Active Radar Badge** in Live Bot Telemetry.
+- **Smart Second-Chance, Near-Miss AI Re-Check & Post-Win Cool-Off Engine:**
+  - Tokens initially blocked only by early liquidity or momentum automatically receive configurable **2nd-chance re-checks** (default: up to `2` retries spaced `90s` apart, capped at 5 per scan) while hard rug risks and expired tokens stay permanently blocked.
+  - Added configurable **multi-wave re-entry** (`Max Trades / Token` default `2` or `Unlimited`, `Re-Entry Cool-Off` default `5m` / min `2m`, `Allow re-entry after a loss` off by default) and optional **1-time follow-up AI re-grading** for `6–7/10` near-miss skips.
+- **14 New Customizable Strategy, Slippage & Filter Controls (`⚙ Trading & Strategy`):** Exposed **Buy Slippage (%)**, **Sell Slippage (%)**, **Priority Fee (SOL)**, **Max Trades / Token** (+ `Unlimited`), **Re-Entry Cool-Off (m)**, **2nd-Chance Wait (s) & Max Retries**, **Allow Re-Entry After Loss**, **Near-Miss AI Re-Check**, **Min 5m Volume ($)**, **Min 5m Buys**, **Max 5m Gain (%)**, **Max FDV/Liq Ratio (x)**, **Min Holders**, and **Max Top 10%**—with dynamic Gemini AI prompt synchronization.
+- **Unified Alien Holo-Glass Terminal (`HoloTheme.xaml`) & Sweeping Laser Scanline:** Restyled all four holographic modules (`API & Wallet`, `Trading & Strategy`, `Guide & Docs`, `Export CSV`) with translucent holo-glass cards, plasma-magenta high-risk frames, custom plasma pill toggle switches, reactor diamond radio selectors, glowing focus inputs, thin neon scrollbars, glowing corner brackets, and a continuous sweeping laser scanline.
+- **Interactive Alien Optic Magnifier (`🔍 OPTIC`):** Added a toggleable `260×260` live optical reticle lens with a rotating cyber-ring, exact center click-dot alignment, and smooth mouse-wheel zoom (`1.30x`–`3.00x`) across the entire Holo-HUD.
+- **Live Robot Cursor Gaze Tracking & Expanded 16-Sound Audio Suite:** The AI robot co-pilot's head and glowing cyan eyes now smoothly track your cursor across the window in Standby Mode and while projecting the Holo-HUD (with a gentle initial turn away from the hologram), paired with 8 new dedicated sci-fi sound effects (`Sounds\`) for switches, radio selectors, input focus, typing, active scrolling/scrollbar dragging, hyperlinks, and back/cancel actions.
+
+### Improved
+- **Execution & Exit Reliability Hardening:** Added `PairAddress` and highest-liquidity pool matching in the 2-second position exit tracker, RPC indexing retry plus SOL-value fallback for 9-decimal tokens on Live buys, and a Meteora DLMM WebSocket guard so discrete-bin pools use the 2-second HTTP price feed cleanly.
+- **Built-In User Guide (`HoloDocsView`):** Updated all chapters to reflect the 12-second 0-CU radar, multi-wave re-entry rules, and customizable strategy parameters.
+
+---
+
 ## [v1.1.1](https://github.com/SolHorizon/SolHorizon/releases/tag/v1.1.1) — 2026-12-18
 
 ### Added
