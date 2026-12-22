@@ -4,6 +4,19 @@ All notable changes to **SolHorizon** (Windows 10/11 x64) are documented in this
 
 ---
 
+## [v1.2.1](https://github.com/SolHorizon/SolHorizon/releases/tag/v1.2.1) — 2026-12-22
+
+### Added
+- **Allowed Quote Pairs Selector (`SOL + USDC Pairs` Default):** Added a 3-option quote-pair filter in **⚙ Trading & Strategy** (`SOL + USDC Pairs` default, `SOL / wSOL Only`, `Any Quote Token`) with smart pool preference in the DEX Screener batch enricher—automatically blocking multi-hop wrapped BTC and exotic quote pairs (`WBTC`, `cbBTC`, `NVDAx`) before spending RugCheck or Gemini AI calls.
+- **Cosmic Startup Brand Logo & Automatic GitHub Update Checker:** Added an animated vector recreation of the SolHorizon icon, shimmering two-tone wordmark (`LOCAL SOLANA DEX TRADING BOT • AI & RUG SHIELD`), sonar-pulsing version pill, background GitHub Releases API check with 3-second anti-spam click cooldown, and 1-click download redirect to `solhorizon.github.io` whenever a newer release is published.
+- **Live Holographic `📜 What's New` Release History Viewer:** Added a clickable `📜 What's New` pill on the opening horizon and inside the Holo-HUD menu that dynamically fetches, caches, and renders all releases directly from GitHub `CHANGELOG.md` with clickable `vX.Y.Z • YYYY-MM-DD` navigation buttons and instant update cache pre-warming.
+
+### Improved
+- **Data-Driven Default Strategy & Screener Thresholds:** Upgraded default `Min Liquidity` (`$3,000` → `$8,000`), `Min 5m Volume` (`$800` → `$1,500`), and `Min 5m Buys` (`6` → `10`), and tightened default `Sell Slippage` (`12%` → `10%`) to prevent single-sell micro-pool stop-loss wicks and reduce exit slippage.
+- **Expanded Beginner-Friendly Built-In Guide (`📖 Guide & Docs`):** Added plain-English explanations for Allowed Quote Pairs, all Pre-Buy Screener filter thresholds, the `🔍 OPTIC` Magnifier Lens, Table 1 row colors and status badges, and expanded Chapter 6's Solana & DEX Glossary.
+
+---
+
 ## [v1.2.0](https://github.com/SolHorizon/SolHorizon/releases/tag/v1.2.0) — 2026-12-20
 
 ### Added
