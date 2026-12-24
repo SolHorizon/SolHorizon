@@ -29,6 +29,16 @@ Users running Windows Firewall, GlassWire, or packet monitors can verify that So
 | **AI Momentum Scoring** | `googleapis.com` | User-configured Google Gemini AI candidate grading |
 | **Updates, Changelog & Partners** | `github.com`, `githubusercontent.com` | Anonymous read-only release version, `CHANGELOG.md` & `partners.json` checks |
 
+## Software Bill of Materials (SBOM)
+SolHorizon is compiled as a self-contained **.NET 10 (`net10.0-windows` / `win-x64`)** desktop application using only official Microsoft and standard open-source Solana NuGet packages:
+
+| Dependency / Runtime | Purpose |
+| :--- | :--- |
+| **Microsoft .NET 10 Desktop Runtime (`win-x64`)** | Core WPF UI framework, async networking (`HttpClient`), and JSON serialization (`System.Text.Json`) |
+| **`System.Security.Cryptography.ProtectedData`** | Local Windows DPAPI (`CurrentUser`) encryption for API keys, private keys, and settings |
+| **`Solnet.Wallet` / `Solnet.Rpc` / `Solnet.Programs`** | Local Ed25519 key derivation, Base58 encoding, transaction decoding, and local swap signing |
+| **`Microsoft.Web.WebView2`** | Embedded hardware-accelerated WebView2 media rendering |
+
 ## Binary Verification
 Always verify the official installer SHA-256 checksum before running:
 - **`SolHorizon-Setup.msi` (`v1.2.2`):** `a8f8d5209ff87d053b17f68ffd64849cd0f0e7597297e054d29cc84995b534cd`
