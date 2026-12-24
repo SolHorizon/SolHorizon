@@ -4,6 +4,19 @@ All notable changes to **SolHorizon** (Windows 10/11 x64) are documented in this
 
 ---
 
+## [v1.2.2](https://github.com/SolHorizon/SolHorizon/releases/tag/v1.2.2) — 2026-12-24
+
+### Added
+- **🤝 Partner & Referral Program (`33.3%` Instant On-Chain wSOL Payouts):**
+  - **Holographic Partner Dashboard (`HoloReferralView`):** Accessible via the floating **`⛵ REFER & EARN wSOL`** ocean skiff on the startup horizon or inside the Holo-HUD menu (`🤝 Refer & Earn wSOL`). Verifies active Wrapped SOL (`wSOL`) token accounts on-chain via Solana RPC, auto-saves verified creator profiles via DPAPI, submits creator applications in 1 click (Email with automatic clipboard backup or pre-filled GitHub Issue), and displays live approval status and on-chain `wSOL` balances.
+  - **Zero-Code Auto-Attribution & Alternating Jupiter Routing:** Creators share `https://solhorizon.github.io/?ref=YOUR_CODE`, which automatically serves the untouched official `SolHorizon-Setup-YOUR_CODE.msi` installer. On first launch, SolHorizon silently locks attribution via DPAPI, blocks self-referrals, and routes **1 out of every 3 Live SOL sell fees (`33.3%`)** directly to the partner's `wSOL` account on-chain via Jupiter.
+- **📖 Chapter 7 — Partner & Referral Guide (`HoloDocsView`):** Added a dedicated chapter to the built-in Knowledge Matrix covering instant on-chain `wSOL` payouts, creator onboarding, and permanent attribution rules.
+
+### Improved
+- **Automatic `wSOL` Account Preservation in `Reclaim Rent`:** Updated `ReclaimAllEmptyRentAsync()` to vacuum zero-balance SPL and Token-2022 meme-coin accounts (`~0.00204 SOL` each) while intentionally preserving Wrapped SOL (`wSOL`) token accounts—saving repeat Jupiter swap rent overhead for all traders and ensuring approved Partner `wSOL` payouts never pause.
+
+---
+
 ## [v1.2.1](https://github.com/SolHorizon/SolHorizon/releases/tag/v1.2.1) — 2026-12-22
 
 ### Added
