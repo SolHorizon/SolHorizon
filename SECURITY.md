@@ -14,8 +14,20 @@
 | 1.0.0   | ❌ Deprecated (Superseded by v1.2.2) |
 
 ## Local Encryption & Architecture
-- **Zero External Servers:** SolHorizon connects strictly from the user's PC to user-configured endpoints (Alchemy/Helius RPC, Google Gemini, RugCheck, DEX Screener, Jupiter) plus anonymous read-only update/changelog/partner checks against GitHub Releases.
-- **Windows DPAPI:** API keys, burner private keys, and referral attribution settings are encrypted locally per Windows user account under `%LocalAppData%\SolHorizon\`.
+- **Zero External Servers:** SolHorizon connects strictly from the user's PC to user-configured endpoints plus anonymous read-only update/changelog/partner checks against GitHub.
+- **Windows DPAPI (`CurrentUser`):** API keys, burner private keys, strategy thresholds, and referral attribution settings are encrypted locally per Windows user account under `%LocalAppData%\SolHorizon\trade_settings.dat`.
+- **Burner Wallet Isolation:** Always use a dedicated low-balance trading wallet funded only with the SOL you intend to trade, and back up your recovery phrase offline.
+
+## Outbound Network Host Whitelist (Firewall Auditable)
+Users running Windows Firewall, GlassWire, or packet monitors can verify that SolHorizon communicates **only** with these domains:
+
+| Category | Exact Hostnames | Purpose |
+| :--- | :--- | :--- |
+| **Solana RPC & WebSockets** | `*.g.alchemy.com`, `*.helius-rpc.com`, `solana.com` | User-configured RPC balance, token accounts & live vault subscriptions |
+| **DEX Discovery & Safety** | `dexscreener.com`, `api.rugcheck.xyz` | 0-CU pair discovery, 2s fallback pricing & pre-buy safety checks |
+| **Swap Routing** | `quote-api.jup.ag`, `lite-api.jup.ag`, `api.jup.ag` | Non-custodial Jupiter swap quotes & transaction assembly |
+| **AI Momentum Scoring** | `googleapis.com` | User-configured Google Gemini AI candidate grading |
+| **Updates, Changelog & Partners** | `github.com`, `githubusercontent.com` | Anonymous read-only release version, `CHANGELOG.md` & `partners.json` checks |
 
 ## Binary Verification
 Always verify the official installer SHA-256 checksum before running:
