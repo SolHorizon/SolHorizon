@@ -1,14 +1,14 @@
 SOLHORIZON END-USER LICENSE AGREEMENT (EULA) & RISK DISCLOSURE
 
-Version 1.2.2 — Copyright (c) 2026 SolHorizon (solhorizonapp@proton.me)
+Version 1.2.3 — Copyright (c) 2026 SolHorizon (solhorizonapp@proton.me)
 
 1. GRANT OF LICENSE
-SolHorizon grants you a personal, non-exclusive, non-transferable, revocable license to install and use the SolHorizon desktop software on Windows 10/11 (64-bit) computers. You may not decompile, reverse-engineer, disassemble, or redistribute modified copies of the software.
+SolHorizon grants you a personal, non-exclusive, non-transferable, revocable license to install and use the SolHorizon desktop software on Windows 10/11 (64-bit) computers. While the SolHorizon.Core security and wallet library is published openly for public audit, you may not decompile, reverse-engineer, disassemble, bypass integrity checks in, or redistribute modified copies of the proprietary SolHorizon application binaries.
 
-2. NON-CUSTODIAL OPERATION & LOCAL SECURITY
-SolHorizon operates locally on your computer. Your API keys and burner wallet private keys are encrypted locally via Windows DPAPI and are never transmitted to SolHorizon servers. You are solely responsible for securing your computer, Windows account, and wallet recovery phrases.
+2. NON-CUSTODIAL OPERATION & OPEN-SOURCE SECURITY CORE
+SolHorizon operates locally on your computer. All security, wallet, encryption, swap routing, and market verification operations are handled by the open-source, unobfuscated SolHorizon.Core.dll library, whose source code and GitHub Actions SHA-256 build fingerprint are publicly verifiable at https://github.com/SolHorizon/SolHorizon. Your API keys and burner wallet private keys are encrypted locally via Windows DPAPI and are never transmitted to SolHorizon servers. You are solely responsible for securing your computer, Windows account, and wallet recovery phrases.
 
-3. CRYPTOCURRENCY & TRADING RISK DISCLAIMER
+3. CRYPTOCURRENCY & TRADING RISK DISCLOSURE
 Trading decentralized cryptocurrency tokens on Solana carries extreme financial risk, including total loss of capital due to market volatility, smart-contract exploits, slippage, or liquidity rug pulls. SolHorizon is an automated analytical and execution tool and does NOT provide financial, investment, or legal advice. You use Paper Mode and Live SOL Mode entirely at your own risk.
 
 4. TRANSPARENT PLATFORM FEE
