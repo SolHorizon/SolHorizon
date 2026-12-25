@@ -4,18 +4,21 @@
 
 | Version | Supported |
 | ------- | --------- |
-| 1.2.2   | ✅ Yes (Latest) |
-| 1.2.1   | ❌ Deprecated (Superseded by v1.2.2) |
-| 1.2.0   | ❌ Deprecated (Superseded by v1.2.2) |
-| 1.1.1   | ❌ Deprecated (Superseded by v1.2.2) |
-| 1.1.0   | ❌ Deprecated (Superseded by v1.2.2) |
-| 1.0.2   | ❌ Deprecated (Superseded by v1.2.2) |
-| 1.0.1   | ❌ Deprecated (Superseded by v1.2.2) |
-| 1.0.0   | ❌ Deprecated (Superseded by v1.2.2) |
+| 1.2.3   | ✅ Yes (Latest) |
+| 1.2.2   | ❌ Deprecated (Superseded by v1.2.3) |
+| 1.2.1   | ❌ Deprecated (Superseded by v1.2.3) |
+| 1.2.0   | ❌ Deprecated (Superseded by v1.2.3) |
+| 1.1.1   | ❌ Deprecated (Superseded by v1.2.3) |
+| 1.1.0   | ❌ Deprecated (Superseded by v1.2.3) |
+| 1.0.2   | ❌ Deprecated (Superseded by v1.2.3) |
+| 1.0.1   | ❌ Deprecated (Superseded by v1.2.3) |
+| 1.0.0   | ❌ Deprecated (Superseded by v1.2.3) |
 
-## Local Encryption & Architecture
+## Open-Source Security Core & Local Encryption Architecture
+- **Open-Source `SolHorizon.Core.dll`:** All Windows DPAPI encryption (`SecretsVault`), burner wallet key decoding & rent reclamation (`SolanaWalletManager`), non-custodial Jupiter swap routing/signing (`JupiterSwapClient`), and DEX Screener / RugCheck / pool vault verification (`MarketAndSafetyClient`) live in the unobfuscated `SolHorizon.Core/` project in this repository and are compiled transparently by GitHub Actions (`.github/workflows/build-core.yml`).
+- **Runtime SHA-256 Tamper Lock:** `SolHorizon.exe` verifies the exact SHA-256 fingerprint of `SolHorizon.Core.dll` before starting any trading session—blocking modified or unofficial third-party DLLs.
 - **Zero External Servers:** SolHorizon connects strictly from the user's PC to user-configured endpoints plus anonymous read-only update/changelog/partner checks against GitHub.
-- **Windows DPAPI (`CurrentUser`):** API keys, burner private keys, strategy thresholds, and referral attribution settings are encrypted locally per Windows user account under `%LocalAppData%\SolHorizon\trade_settings.dat`.
+- **Windows DPAPI (`CurrentUser`):** API keys, burner private keys, strategy thresholds, and referral attribution settings are encrypted locally per Windows user account under `%LocalAppData%\SolHorizon\`.
 - **Burner Wallet Isolation:** Always use a dedicated low-balance trading wallet funded only with the SOL you intend to trade, and back up your recovery phrase offline.
 
 ## Outbound Network Host Whitelist (Firewall Auditable)
@@ -34,14 +37,16 @@ SolHorizon is compiled as a self-contained **.NET 10 (`net10.0-windows` / `win-x
 
 | Dependency / Runtime | Purpose |
 | :--- | :--- |
+| **`SolHorizon.Core.dll` (Open Source)** | Unobfuscated security, DPAPI vault, wallet, Jupiter swap & RugCheck verification library |
 | **Microsoft .NET 10 Desktop Runtime (`win-x64`)** | Core WPF UI framework, async networking (`HttpClient`), and JSON serialization (`System.Text.Json`) |
 | **`System.Security.Cryptography.ProtectedData`** | Local Windows DPAPI (`CurrentUser`) encryption for API keys, private keys, and settings |
 | **`Solnet.Wallet` / `Solnet.Rpc` / `Solnet.Programs`** | Local Ed25519 key derivation, Base58 encoding, transaction decoding, and local swap signing |
 | **`Microsoft.Web.WebView2`** | Embedded hardware-accelerated WebView2 media rendering |
 
-## Binary Verification
-Always verify the official installer SHA-256 checksum before running:
-- **`SolHorizon-Setup.msi` (`v1.2.2`):** `a8f8d5209ff87d053b17f68ffd64849cd0f0e7597297e054d29cc84995b534cd`
+## Binary Verification (`v1.2.3`)
+Always verify both official SHA-256 checksums before running:
+- **`SolHorizon-Setup.msi` (`v1.2.3`):** `056e6d0166120febe29db09a6a484268d249a4f4902426173e3c3b3c56b6fa19`
+- **`SolHorizon.Core.dll` (GitHub Actions Verified):** `E2E648D992445D2A787F1393CBCDE4F36FFF5A4C630A807C2C954F10169ECD01`
 
 ## Reporting a Vulnerability
 Please report any security concerns or bugs privately to **solhorizonapp@proton.me**.
