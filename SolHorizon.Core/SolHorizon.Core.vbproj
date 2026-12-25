@@ -8,6 +8,7 @@
 		<Copyright>© 2026 SolHorizon</Copyright>
 		<Deterministic>true</Deterministic>
 		<ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
+		<DebugType>none</DebugType>
 		<PathMap>$(MSBuildProjectDirectory)=/_/SolHorizon.Core</PathMap>
 	</PropertyGroup>
 
