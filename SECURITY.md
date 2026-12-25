@@ -46,7 +46,7 @@ SolHorizon is compiled as a self-contained **.NET 10 (`net10.0-windows` / `win-x
 ## Binary Verification (`v1.2.3`)
 Always verify both official SHA-256 checksums before running:
 - **`SolHorizon-Setup.msi` (`v1.2.3`):** `056e6d0166120febe29db09a6a484268d249a4f4902426173e3c3b3c56b6fa19`
-- **`SolHorizon.Core.dll` (GitHub Actions Verified):** `E2E648D992445D2A787F1393CBCDE4F36FFF5A4C630A807C2C954F10169ECD01`
+- **`SolHorizon.Core.dll` ([GitHub Actions Build #7 Verified](https://github.com/SolHorizon/SolHorizon/actions/runs/51705836308)):** `E2E648D992445D2A787F1393CBCDE4F36FFF5A4C630A807C2C954F10169ECD01`
 
 ## Reporting a Vulnerability
 Please report any security concerns or bugs privately to **solhorizonapp@proton.me**.
