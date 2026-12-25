@@ -11,7 +11,7 @@ assignees: ''
 A clear description of what happened.
 
 **Environment**
-- SolHorizon Version: (e.g., v1.2.1)
+- SolHorizon Version: (e.g., v1.2.3)
 - Windows Version: (Windows 10 or Windows 11 x64)
 - Active Mode: (Paper Mode or Live SOL Mode)
 
