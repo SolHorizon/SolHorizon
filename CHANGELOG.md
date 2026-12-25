@@ -4,6 +4,17 @@ All notable changes to **SolHorizon** (Windows 10/11 x64) are documented in this
 
 ---
 
+## [v1.2.3](https://github.com/SolHorizon/SolHorizon/releases/tag/v1.2.3) — 2026-12-25
+
+### Added
+- **🔓 Open-Source Security, Wallet & Swap Core (`SolHorizon.Core.dll`):**
+  - Extracted all local Windows DPAPI encryption (`SecretsVault`), burner wallet key decoding & rent reclamation (`SolanaWalletManager`), non-custodial Jupiter swap routing/signing (`JupiterSwapClient`), and DEX Screener / RugCheck / pool vault verification (`MarketAndSafetyClient`) into the **100% open-source, unobfuscated `SolHorizon.Core` library** published directly in this repository (`SolHorizon.Core/`).
+- **⚙️ Automated GitHub Actions Reproducible Builds & Runtime SHA-256 Tamper Lock:**
+  - Added an automated GitHub Actions CI workflow (`.github/workflows/build-core.yml`) that compiles `SolHorizon.Core.dll` directly from the public repository source on every commit and publishes its official SHA-256 fingerprint (`E2E648D992445D2A787F1393CBCDE4F36FFF5A4C630A807C2C954F10169ECD01`).
+  - Added a strict runtime SHA-256 integrity check inside `SolHorizon.exe` that verifies `SolHorizon.Core.dll` byte-for-byte before igniting engines—protecting traders from tampered third-party binaries while allowing anyone to audit and verify the exact DLL shipped inside the `.msi` installer.
+
+---
+
 ## [v1.2.2](https://github.com/SolHorizon/SolHorizon/releases/tag/v1.2.2) — 2026-12-24
 
 ### Added
