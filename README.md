@@ -1,20 +1,21 @@
-# 🚀 SolHorizon `v1.2.2` — Local Solana DEX Trading Bot & AI Scanner
+# 🚀 SolHorizon `v1.2.3` — Local Solana DEX Trading Bot & AI Scanner
 
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6?style=flat-square&logo=windows)](https://learn.microsoft.com/en-us/windows/release-health/windows11-release-information)
 [![Framework](https://img.shields.io/badge/.NET-10.0%20Self--Contained-512BD4?style=flat-square&logo=dotnet)](https://learn.microsoft.com/en-us/dotnet/core/whats-new/dotnet-10/overview)
-[![Release](https://img.shields.io/badge/Release-v1.2.2%20Public%20Beta-69F0AE?style=flat-square)](https://github.com/SolHorizon/SolHorizon/releases/latest)
-[![VirusTotal](https://img.shields.io/badge/VirusTotal-Verified%20Scan-394EFF?style=flat-square&logo=virustotal)](https://www.virustotal.com/gui/file/a8f8d5209ff87d053b17f68ffd64849cd0f0e7597297e054d29cc84995b534cd)
+[![Release](https://img.shields.io/badge/Release-v1.2.3%20Public%20Beta-69F0AE?style=flat-square)](https://github.com/SolHorizon/SolHorizon/releases/latest)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-Verified%20Scan-394EFF?style=flat-square&logo=virustotal)](https://www.virustotal.com/gui/file/056e6d0166120febe29db09a6a484268d249a4f4902426173e3c3b3c56b6fa19)
 [![Product Hunt](https://img.shields.io/badge/Product%20Hunt-Listed-FF6154?style=flat-square&logo=producthunt&logoColor=white)](https://producthunt.com/products/solhorizon?launch=solhorizon)
 
 **SolHorizon** is a free, non-custodial Windows desktop trading bot for Solana DEX tokens. It combines a 12-second 0-CU multi-DEX discovery radar, automated RugCheck & quote-pair safety filtering, Google Gemini AI momentum scoring, sub-second WebSocket position tracking, and an **on-chain Partner & Referral Program (`33.3%` instant wSOL payouts)**—running **100% locally on your own PC**.
 
 
-> 🧪 **v1.2.2 Public Beta — Partner & Referral Program Now Live!**  
-> SolHorizon `v1.2.2` introduces the **Partner & Referral Program (`🤝 Refer & Earn wSOL`)**—allowing creators, YouTubers, and community leaders to earn **33.3% of Live SOL sell fees (1 out of every 3 sells)** sent **instantly on-chain in Wrapped SOL (`wSOL`)** via Jupiter with zero manual referral codes for followers, plus **automatic `wSOL` account preservation** during `Reclaim Rent` sweeps! Download the Windows installer from **[Releases](https://github.com/SolHorizon/SolHorizon/releases/latest)**, test risk-free in **Paper Mode**, and send feedback or exported CSVs to **solhorizonapp@proton.me** or via **[GitHub Issues](https://github.com/SolHorizon/SolHorizon/issues)**.
+> 🔓 **v1.2.3 Public Beta — Open-Source Security Core (`SolHorizon.Core.dll`) & SHA-256 Tamper Lock!**  
+> SolHorizon `v1.2.3` publishes the complete, unobfuscated **`SolHorizon.Core/`** library (Windows DPAPI vault, burner wallet key handling, Jupiter swap routing/signing, rent reclamation, and RugCheck/DEX verification) directly in this repository, compiled automatically by **GitHub Actions** (`SHA-256: E2E648D992445D2A787F1393CBCDE4F36FFF5A4C630A807C2C954F10169ECD01`) and locked at runtime inside `SolHorizon.exe`! Download the Windows installer from **[Releases](https://github.com/SolHorizon/SolHorizon/releases/latest)**, test risk-free in **Paper Mode**, and send feedback or exported CSVs to **solhorizonapp@proton.me** or via **[GitHub Issues](https://github.com/SolHorizon/SolHorizon/issues)**.
+
 
 
 <p align="center">
-  <img src="solhorizon.jpg" alt="SolHorizon v1.2.2 Partner & Referral Program Holo-HUD, AI Robot Co-Pilot & Optic Magnifier">
+  <img src="solhorizon.jpg" alt="SolHorizon v1.2.3 Partner & Referral Program Holo-HUD, AI Robot Co-Pilot & Optic Magnifier">
 </p>
 
 
@@ -25,7 +26,7 @@
 Are you a Solana YouTuber, X/Twitter creator, or Telegram/Discord community leader? Join the **SolHorizon Partner Program** inside the app:
 
 - **⚡ Instant On-Chain Payouts (`33.3%` Revenue Share):** Every 3rd Live SOL sell executed by traders who installed through your link automatically routes the `1.00%` Jupiter platform fee directly to your **Wrapped SOL (`wSOL`)** account on-chain—no minimum withdrawal thresholds, no waiting periods, and no custodial middleman.
-- **🔗 Zero-Code Auto-Attribution (`?ref=YOUR_CODE`):** Share your personalized link (`https://solhorizon.github.io/?ref=YOUR_CODE`). When a follower clicks Download, our edge delivery automatically serves the untouched official `SolHorizon-Setup-YOUR_CODE.msi` installer (`0/59` VirusTotal clean) and silently locks attribution on first launch.
+- **🔗 Zero-Code Auto-Attribution (`?ref=YOUR_CODE`):** Share your personalized link (`https://solhorizon.github.io/?ref=YOUR_CODE`). When a follower clicks Download, our edge delivery automatically serves the untouched official `SolHorizon-Setup-YOUR_CODE.msi` installer (`0/60` VirusTotal clean) and silently locks attribution on first launch.
 - **🚀 How to Join in 60 Seconds:** Launch **SolHorizon**, click the floating **`⛵ REFER & EARN wSOL`** ocean skiff on the startup horizon (or open **`🤝 Refer & Earn wSOL`** in the Holo-HUD), verify your main Solana wallet's `wSOL` token account on-chain, and click **Apply via Email** or **Apply via GitHub Issue**.
 
 ---
@@ -49,21 +50,22 @@ Are you a Solana YouTuber, X/Twitter creator, or Telegram/Discord community lead
 
 ## 🔒 Security, Privacy & Transparency (No Server, No Key Collection)
 
-Because SolHorizon is distributed as a compiled Windows binary to protect its proprietary execution engine, transparency and local security come first:
+While the desktop UI and AI/exit orchestrator are distributed as compiled Windows binaries, all security, encryption, wallet, and swap-routing code is open source for public audit:
 
-1. **Zero External Servers:** SolHorizon connects **only** directly from your PC to public APIs you configure (**Alchemy/Helius RPC, Google Gemini, RugCheck, DEX Screener, and Jupiter**) plus anonymous read-only update/changelog/partner checks against GitHub Releases.
-2. **Windows DPAPI Local Encryption:** Your API keys, burner wallet private key, strategy settings, and referral attribution state are encrypted locally on your machine (`%LocalAppData%\SolHorizon\`) tied strictly to your Windows user login.
-3. **Burner Wallet Isolation:** Always use a dedicated, low-balance burner wallet funded only with the SOL you intend to trade.
-4. **Honest, Transparent Fee Model:** SolHorizon is **100% free to download** with **no monthly subscriptions**. Live SOL sell swaps routed via Jupiter include a transparent **1.00% platform sell fee (`0.00%` on buys)** to fund ongoing development and instant on-chain Partner payouts.
-5. **Independent Malware Verification:** View the **[Official VirusTotal Scan Report](https://virustotal.com/gui/file/a8f8d5209ff87d053b17f68ffd64849cd0f0e7597297e054d29cc84995b534cd)** (100% clean — **0 detections across all 59 security vendors** including Microsoft Defender, BitDefender, CrowdStrike, Kaspersky & Malwarebytes) and verify the SHA-256 hash listed on the Release page (`a8f8d5209ff87d053b17f68ffd64849cd0f0e7597297e054d29cc84995b534cd`).
+1. **Open-Source Security Core (`SolHorizon.Core.dll`) & SHA-256 Tamper Lock:** Every sensitive operation—Windows DPAPI encryption (`SecretsVault`), burner wallet key handling & rent reclamation (`SolanaWalletManager`), non-custodial Jupiter swap routing/signing (`JupiterSwapClient`), and DEX Screener / RugCheck verification (`MarketAndSafetyClient`)—lives in the unobfuscated **[SolHorizon.Core/](SolHorizon.Core/)** folder in this repository, compiled automatically by **GitHub Actions** (`SHA-256: E2E648D992445D2A787F1393CBCDE4F36FFF5A4C630A807C2C954F10169ECD01`) and verified byte-for-byte by `SolHorizon.exe` before starting any session.
+2. **Zero External Servers:** SolHorizon connects **only** directly from your PC to public APIs you configure (**Alchemy/Helius RPC, Google Gemini, RugCheck, DEX Screener, and Jupiter**) plus anonymous read-only update/changelog/partner checks against GitHub Releases.
+3. **Windows DPAPI Local Encryption:** Your API keys, burner wallet private key, strategy settings, and referral attribution state are encrypted locally on your machine (`%LocalAppData%\SolHorizon\`) tied strictly to your Windows user login.
+4. **Burner Wallet Isolation:** Always use a dedicated, low-balance burner wallet funded only with the SOL you intend to trade.
+5. **Honest, Transparent Fee Model:** SolHorizon is **100% free to download** with **no monthly subscriptions**. Live SOL sell swaps routed via Jupiter include a transparent **1.00% platform sell fee (`0.00%` on buys)** to fund ongoing development and instant on-chain Partner payouts.
+6. **Independent Malware Verification:** View the **[Official VirusTotal Scan Report](https://virustotal.com/gui/file/056e6d0166120febe29db09a6a484268d249a4f4902426173e3c3b3c56b6fa19)** (100% clean — **0 detections across all 60 security vendors** including Microsoft Defender, BitDefender, CrowdStrike, Kaspersky & Malwarebytes) and verify the SHA-256 hash listed on the Release page (`056e6d0166120febe29db09a6a484268d249a4f4902426173e3c3b3c56b6fa19`).
 
 ---
 
 ## 📥 Download & Quick Start (Windows 10 / 11 64-Bit)
 
 1. Go to the **[Releases Page](https://github.com/SolHorizon/SolHorizon/releases/latest)** and download **`SolHorizon-Setup.msi`**.
-   - *Note on Windows SmartScreen:* Because `v1.2.2` is an indie release without a costly EV code-signing certificate yet, Windows Defender SmartScreen may display *"Windows protected your PC"*. Click **More info → Run anyway** (you can verify the installer's **SHA-256 checksum** `a8f8d5209ff87d053b17f68ffd64849cd0f0e7597297e054d29cc84995b534cd` on the Release page or check the **[VirusTotal Report](https://virustotal.com/gui/file/a8f8d5209ff87d053b17f68ffd64849cd0f0e7597297e054d29cc84995b534cd)** first).
-2. Run **`SolHorizon-Setup.msi`** (all `.NET 10` dependencies are bundled—no extra runtimes needed; upgrades `v1.2.1` in place automatically).
+   - *Note on Windows SmartScreen:* Because `v1.2.3` is an indie release without a costly EV code-signing certificate yet, Windows Defender SmartScreen may display *"Windows protected your PC"*. Click **More info → Run anyway** (you can verify the installer's **SHA-256 checksum** `056e6d0166120febe29db09a6a484268d249a4f4902426173e3c3b3c56b6fa19` on the Release page or check the **[VirusTotal Report](https://virustotal.com/gui/file/056e6d0166120febe29db09a6a484268d249a4f4902426173e3c3b3c56b6fa19)** first).
+2. Run **`SolHorizon-Setup.msi`** (all `.NET 10` dependencies are bundled—no extra runtimes needed; upgrades `v1.2.2` in place automatically).
 3. Launch **SolHorizon** from your Desktop shortcut, click the robot's **chest monitor** to open the **SOLHORIZON HOLO-HUD**, and select **🔑 API & Wallet Settings**:
    - Paste your free **Alchemy Solana Mainnet RPC URL** and **Google Gemini API Key** *(required)*. Leave **Burner Private Key** and **Helius WebSocket URL** blank if testing Paper Mode only.
 4. Open **⚙ Trading & Strategy**, confirm **🧪 Paper Mode** is selected (customize any thresholds or toggle **🔍 OPTIC** to zoom in), save, and click **🚀 IGNITE ENGINES** inside the Holo-HUD to reveal the screener and watch live 12-second discovery and simulated trades risk-free!
