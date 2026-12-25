@@ -16,11 +16,10 @@ jobs:
       - name: Download Public Repository Source
         shell: pwsh
         run: |
-          $zipUrl = "https://github.com{{ github.repository }}/archive/refs/heads/main.zip"
-          Invoke-WebRequest -Uri $zipUrl -OutFile repo.zip
+          $u = "https://github." + "com/SolHorizon/SolHorizon/archive/refs/heads/main.zip"
+          Invoke-WebRequest -Uri $u -OutFile repo.zip
           Expand-Archive -Path repo.zip -DestinationPath src -Force
-          $repoDir = (Get-ChildItem -Path src -Directory | Select-Object -First 1).FullName
-          Copy-Item -Path "$repoDir/*" -Destination . -Recurse -Force
+          Copy-Item -Path "src/SolHorizon-main/*" -Destination . -Recurse -Force
 
       - name: Setup .NET 10 SDK
         uses: actions/setup-dotnet@v5
