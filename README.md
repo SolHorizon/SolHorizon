@@ -4,7 +4,8 @@
 [![Framework](https://img.shields.io/badge/.NET-10.0%20Self--Contained-512BD4?style=flat-square&logo=dotnet)](https://learn.microsoft.com/en-us/dotnet/core/whats-new/dotnet-10/overview)
 [![Release](https://img.shields.io/badge/Release-v1.2.3%20Public%20Beta-69F0AE?style=flat-square)](https://github.com/SolHorizon/SolHorizon/releases/latest)
 [![VirusTotal](https://img.shields.io/badge/VirusTotal-Verified%20Scan-394EFF?style=flat-square&logo=virustotal)](https://www.virustotal.com/gui/file/056e6d0166120febe29db09a6a484268d249a4f4902426173e3c3b3c56b6fa19)
-[![Product Hunt](https://img.shields.io/badge/Product%20Hunt-Listed-FF6154?style=flat-square&logo=producthunt&logoColor=white)](https://producthunt.com/products/solhorizon?launch=solhorizon)
+[![Security Core](https://shields.io/badge/Security%20Core-Open%20Source-00E5FF?style=flat-square&logo=github)](https://github.com/SolHorizon/SolHorizon/actions/runs/51705836308)
+[![Product Hunt](https://img.shields.io/badge/Product%20Hunt-Listed-FF6154?style=flat-square&logo=producthunt&logoColor=white)](https://producthunt.com/products/solhorizon)
 
 **SolHorizon** is a free, non-custodial Windows desktop trading bot for Solana DEX tokens. It combines a 12-second 0-CU multi-DEX discovery radar, automated RugCheck & quote-pair safety filtering, Google Gemini AI momentum scoring, sub-second WebSocket position tracking, and an **on-chain Partner & Referral Program (`33.3%` instant wSOL payouts)**—running **100% locally on your own PC**.
 
@@ -52,7 +53,8 @@ Are you a Solana YouTuber, X/Twitter creator, or Telegram/Discord community lead
 
 While the desktop UI and AI/exit orchestrator are distributed as compiled Windows binaries, all security, encryption, wallet, and swap-routing code is open source for public audit:
 
-1. **Open-Source Security Core (`SolHorizon.Core.dll`) & SHA-256 Tamper Lock:** Every sensitive operation—Windows DPAPI encryption (`SecretsVault`), burner wallet key handling & rent reclamation (`SolanaWalletManager`), non-custodial Jupiter swap routing/signing (`JupiterSwapClient`), and DEX Screener / RugCheck verification (`MarketAndSafetyClient`)—lives in the unobfuscated **[SolHorizon.Core/](SolHorizon.Core/)** folder in this repository, compiled automatically by **GitHub Actions** (`SHA-256: E2E648D992445D2A787F1393CBCDE4F36FFF5A4C630A807C2C954F10169ECD01`) and verified byte-for-byte by `SolHorizon.exe` before starting any session.
+1. **Open-Source Security Core (`SolHorizon.Core.dll`) & SHA-256 Tamper Lock:** Every sensitive operation—Windows DPAPI encryption (`SecretsVault`), burner wallet key handling & rent reclamation (`SolanaWalletManager`), non-custodial Jupiter swap routing/signing (`JupiterSwapClient`), and DEX Screener / RugCheck verification (`MarketAndSafetyClient`)—lives in the unobfuscated **[SolHorizon.Core/](SolHorizon.Core/)** folder in this repository, compiled automatically by **[GitHub Actions Build #7](https://github.com/SolHorizon/SolHorizon/actions/runs/51705836308)** (`SHA-256: E2E648D992445D2A787F1393CBCDE4F36FFF5A4C630A807C2C954F10169ECD01`)
+ and verified byte-for-byte by `SolHorizon.exe` before starting any session.
 2. **Zero External Servers:** SolHorizon connects **only** directly from your PC to public APIs you configure (**Alchemy/Helius RPC, Google Gemini, RugCheck, DEX Screener, and Jupiter**) plus anonymous read-only update/changelog/partner checks against GitHub Releases.
 3. **Windows DPAPI Local Encryption:** Your API keys, burner wallet private key, strategy settings, and referral attribution state are encrypted locally on your machine (`%LocalAppData%\SolHorizon\`) tied strictly to your Windows user login.
 4. **Burner Wallet Isolation:** Always use a dedicated, low-balance burner wallet funded only with the SOL you intend to trade.
