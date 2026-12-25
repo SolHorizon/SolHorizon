@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
 	<PropertyGroup>
 		<RootNamespace>SolHorizon.Core</RootNamespace>
@@ -8,7 +8,9 @@
 		<Copyright>© 2026 SolHorizon</Copyright>
 		<Deterministic>true</Deterministic>
 		<ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
+		<PathMap>$(MSBuildProjectDirectory)=/_/SolHorizon.Core</PathMap>
 	</PropertyGroup>
+
 
 	<ItemGroup>
 		<PackageReference Include="Solnet.Rpc" Version="6.1.0" />
