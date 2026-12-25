@@ -43,10 +43,17 @@ SolHorizon is compiled as a self-contained **.NET 10 (`net10.0-windows` / `win-x
 | **`Solnet.Wallet` / `Solnet.Rpc` / `Solnet.Programs`** | Local Ed25519 key derivation, Base58 encoding, transaction decoding, and local swap signing |
 | **`Microsoft.Web.WebView2`** | Embedded hardware-accelerated WebView2 media rendering |
 
-## Binary Verification (`v1.2.3`)
-Always verify both official SHA-256 checksums before running:
+## Binary Verification & SLSA Attestation (`v1.2.3`)
+Always verify both official SHA-256 checksums and GitHub Sigstore attestations before running:
 - **`SolHorizon-Setup.msi` (`v1.2.3`):** `056e6d0166120febe29db09a6a484268d249a4f4902426173e3c3b3c56b6fa19`
-- **`SolHorizon.Core.dll` ([GitHub Actions Build #7 Verified](https://github.com/SolHorizon/SolHorizon/actions/runs/51705836308)):** `E2E648D992445D2A787F1393CBCDE4F36FFF5A4C630A807C2C954F10169ECD01`
+- **`SolHorizon.Core.dll` ([GitHub Actions Build #8 & SLSA Attestations](https://github.com/SolHorizon/SolHorizon/actions/runs/51782570103)):** `E2E648D992445D2A787F1393CBCDE4F36FFF5A4C630A807C2C954F10169ECD01`
+
+### Independent CLI Verification (SLSA Provenance & CycloneDX SBOM)
+Any user with the [GitHub CLI (`gh`)](https://cli.github.com) installed can cryptographically verify that their installed `SolHorizon.Core.dll` was compiled directly on GitHub's cloud runners from this public repository:
+```cmd
+gh attestation verify "C:\Program Files\SolHorizon\SolHorizon\SolHorizon.Core.dll" --repo SolHorizon/SolHorizon
+
+```
 
 ## Reporting a Vulnerability
 Please report any security concerns or bugs privately to **solhorizonapp@proton.me**.
